@@ -1,0 +1,46 @@
+# dependencies
+/node_modules
+
+# package manager files
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# build output
+/.next/
+/out/
+/build
+/dist
+
+# coverage
+/coverage
+
+# generated Prisma client
+/src/generated/prisma/
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# deployment
+.vercel
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# system files
+.DS_Store
+Thumbs.db
+*.pem
+
+# TypeScript
+*.tsbuildinfo
